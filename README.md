@@ -1,6 +1,6 @@
 # Shvet Ghare
 ### Full-Stack Software Engineer
-Mumbai, India | shvetgharework@gmail.com | [LinkedIn](https://www.linkedin.com/in/shvetghare1234/) | [GitHub](https://github.com/ShvetGhareWork/) | [Portfolio](https://shvet.vercel.app)
+Mumbai, India | ghareshvet2006@gmail.com | [LinkedIn](https://www.linkedin.com/in/shvetghare1234/) | [GitHub](https://github.com/ShvetGhareWork/) | [Portfolio](https://shvet.vercel.app)
 
 ---
 
