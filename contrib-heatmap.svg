@@ -56,7 +56,7 @@
   <rect class="box" x="118" y="20" width="10" height="10" fill="#0e4429" rx="2" ry="2" style="animation-delay: 0.105s" />
   <rect class="box" x="118" y="34" width="10" height="10" fill="#0e4429" rx="2" ry="2" style="animation-delay: 0.12s" />
   <rect class="box" x="118" y="48" width="10" height="10" fill="#26a641" rx="2" ry="2" style="animation-delay: 0.135s" />
-  <rect class="box" x="118" y="62" width="10" height="10" fill="#0e4429" rx="2" ry="2" style="animation-delay: 0.15s" />
+  <rect class="box" x="118" y="62" width="10" height="10" fill="#006d32" rx="2" ry="2" style="animation-delay: 0.15s" />
   <rect class="box" x="118" y="76" width="10" height="10" fill="#161b22" rx="2" ry="2" style="animation-delay: 0.165s" />
   <rect class="box" x="118" y="90" width="10" height="10" fill="#161b22" rx="2" ry="2" style="animation-delay: 0.18s" />
   <rect class="box" x="118" y="104" width="10" height="10" fill="#0e4429" rx="2" ry="2" style="animation-delay: 0.195s" />
